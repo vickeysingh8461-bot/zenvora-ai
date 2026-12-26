@@ -1,0 +1,505 @@
+{
+  "theme": "light",
+  "project_name": "ZENVORA AI",
+  "tagline": "Intelligence That Builds The Future.",
+  "philosophy": "Human Vision. Artificial Intelligence. Unlimited Possibilities.",
+  "locale": {
+    "currency_symbol": "₹",
+    "currency_code": "INR",
+    "number_format": "en-IN",
+    "date_format": "dd MMM yyyy, hh:mm a",
+    "bilingual_support": "Hinglish + English toggle / contextual tooltips"
+  },
+  "colors": {
+    "palette_name": "Precision Executive Slate & Electric Indigo",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569"
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "border": "#E2E8F0",
+          "border_hover": "#CBD5E1",
+          "link": "#4338CA",
+          "success": "#047857",
+          "warning": "#B45309",
+          "error": "#BE123C"
+        }
+      },
+      {
+        "name": "sidebar",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "active_item_bg": "#1E293B",
+          "active_item_text": "#38BDF8",
+          "badge_bg": "#312E81",
+          "badge_text": "#E0E7FF"
+        }
+      },
+      {
+        "name": "card_subtle",
+        "kind": "solid",
+        "bg": "#F1F5F9",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569"
+      },
+      {
+        "name": "hero_banner",
+        "kind": "gradient",
+        "contrast_against": "#FFFFFF",
+        "guarantee": "high-contrast solid card with crisp 1px border and 24px internal padding",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "badge": "#4338CA"
+        }
+      },
+      {
+        "name": "terminal_console",
+        "kind": "solid",
+        "bg": "#090D16",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "accent_log": "#38BDF8",
+          "success_log": "#34D399",
+          "warning_log": "#FBBF24",
+          "cursor": "#6366F1"
+        }
+      },
+      {
+        "name": "badge_success",
+        "kind": "solid",
+        "bg": "#ECFDF5",
+        "on_bg": "#065F46",
+        "on_bg_muted": "#047857"
+      },
+      {
+        "name": "badge_warning",
+        "kind": "solid",
+        "bg": "#FFFBEB",
+        "on_bg": "#92400E",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "badge_error",
+        "kind": "solid",
+        "bg": "#FFF1F2",
+        "on_bg": "#9F1239",
+        "on_bg_muted": "#BE123C"
+      },
+      {
+        "name": "badge_info",
+        "kind": "solid",
+        "bg": "#EEF2FF",
+        "on_bg": "#3730A3",
+        "on_bg_muted": "#4338CA"
+      }
+    ],
+    "accent": "#4338CA",
+    "on_accent": "#FFFFFF",
+    "accent_hover": "#3730A3",
+    "accent_light": "#EEF2FF"
+  },
+  "typography": {
+    "font_heading": "'Manrope Variable', sans-serif",
+    "font_body": "'IBM Plex Sans', sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings": "font-bold tracking-tight text-slate-900",
+      "body": "leading-relaxed text-slate-800",
+      "labels": "uppercase tracking-[0.15em] text-xs font-semibold text-slate-500",
+      "monospaced_code": "font-mono text-sm leading-snug tracking-normal"
+    }
+  },
+  "entry_surfaces": {
+    "/": "executive dashboard cockpit — stats row + AI CEO orchestrator banner + active agent grid + approval stream",
+    "/login": "founder PIN security gate — branded split panel with company motto left, quick 4-digit PIN access right",
+    "/agents": "multi-agent roster — 14 agent cards with status chips, task load, performance sparkline, and quick drilldown drawer",
+    "/departments": "15-department matrix — interactive department directory with assigned agents, budget allocations, and active output",
+    "/tasks": "kanban & list orchestrator — multi-stage pipeline (Pending -> In Progress -> Review -> Approved -> Completed) with instant delegation",
+    "/ai-ceo": "strategic command console — objective input field, AI CEO dynamic task breakdown planner, and multi-agent dispatch log",
+    "/chat": "enterprise AI assistant — real-time contextual copilot with Hinglish/English toggle and deep knowledge base integration",
+    "/customers": "B2B/B2C CRM hub — client directory, active subscription tiers (₹499/₹1,499/₹4,999/Custom), and satisfaction scores",
+    "/projects": "software & services portfolio — client & internal product pipeline (Web, AI Chatbots, SaaS tools) with agent assignments",
+    "/finance": "human-in-the-loop financial ledger — revenue streams, monthly cashflow (₹ INR), expense ledger, and mandatory Founder transaction approval gate",
+    "/reports": "executive intelligence archive — agent generated final reports, market research, security audits, and QA test suites",
+    "/performance": "agent performance observatory — Recharts visual analytics, task completion rate, uptime metrics, and department efficiency leaderboards",
+    "/settings": "company command profile — Emergent LLM model selector, PIN reset, founder details (Vickey Singh / Shipla Singh), and full audit trail"
+  },
+  "navigation_architecture": {
+    "sidebar_type": "collapsible_executive_rail",
+    "brand_header": {
+      "logo_mark": "Sparkles / Hexagon AI Node",
+      "name": "ZENVORA AI",
+      "badge": "14 Agents Active"
+    },
+    "modules": [
+      {
+        "key": "dashboard",
+        "label": "Founder Dashboard",
+        "path": "/",
+        "icon": "LayoutDashboard",
+        "description": "Executive Overview & System Health"
+      },
+      {
+        "key": "ai-ceo",
+        "label": "AI CEO Console",
+        "path": "/ai-ceo",
+        "icon": "Cpu",
+        "badge": "Strategic",
+        "description": "Objective Planning & Multi-Agent Delegation"
+      },
+      {
+        "key": "agents",
+        "label": "AI Employees (14)",
+        "path": "/agents",
+        "icon": "Bot",
+        "badge": "14 Ready",
+        "description": "Role, Capabilities, Tasks & Performance"
+      },
+      {
+        "key": "departments",
+        "label": "Departments (15)",
+        "path": "/departments",
+        "icon": "Building2",
+        "description": "15 Operating Units & Agent Mapping"
+      },
+      {
+        "key": "tasks",
+        "label": "Task Management",
+        "path": "/tasks",
+        "icon": "CheckSquare",
+        "description": "Kanban Pipeline & Auto-Assignment"
+      },
+      {
+        "key": "chat",
+        "label": "AI Assistant (Chat)",
+        "path": "/chat",
+        "icon": "MessageSquareText",
+        "description": "Hinglish & English Multi-turn Assistant"
+      },
+      {
+        "key": "customers",
+        "label": "Customers & CRM",
+        "path": "/customers",
+        "icon": "Users",
+        "description": "Lead Generation & Client Accounts"
+      },
+      {
+        "key": "projects",
+        "label": "Projects & Products",
+        "path": "/projects",
+        "icon": "FolderGit2",
+        "description": "SaaS Products & Client Deliverables"
+      },
+      {
+        "key": "finance",
+        "label": "Finance & Approvals",
+        "path": "/finance",
+        "icon": "IndianRupee",
+        "badge": "Gatekeeper",
+        "description": "Expense Tracking & Founder Spend Authorization"
+      },
+      {
+        "key": "reports",
+        "label": "Final Reports",
+        "path": "/reports",
+        "icon": "FileText",
+        "description": "Department Briefs & Research Papers"
+      },
+      {
+        "key": "performance",
+        "label": "Agent Analytics",
+        "path": "/performance",
+        "icon": "BarChart3",
+        "description": "Efficiency, Accuracy & Task Velocity"
+      },
+      {
+        "key": "settings",
+        "label": "Company Settings",
+        "path": "/settings",
+        "icon": "Settings2",
+        "description": "Founder PIN, LLM Config & System Audit"
+      }
+    ],
+    "header_bar": {
+      "left": "Breadcrumbs + Active Module Title",
+      "center": "Global Search / Command Palette (⌘K) + Hinglish Quick Toggle",
+      "right": [
+        "Human Approval Notification Bell (Pending Spend Badge)",
+        "Emergent LLM Status Pill (Online)",
+        "Founder Profile Avatar (Vickey Singh - Founder)"
+      ]
+    }
+  },
+  "visual_enhancers": {
+    "surfaces": "Crisp 1px borders (#E2E8F0) with soft layered micro-shadows (shadow-sm, shadow-md on hover)",
+    "glassmorphism": "Used only for floating sticky headers and quick-filter toolbars (backdrop-blur-md bg-white/85 border-b border-slate-200)",
+    "tactile_controls": "Button controls with distinct hover and active states, clear ring-2 ring-indigo-500/20 on focus",
+    "status_pills": "High-contrast semantic badges with subtle tint background and bold readable text",
+    "data_density": "Mode B High-Density Dashboard Grid with zero wasted whitespace and balanced breathing room (p-6 containers)",
+    "founder_approval_banner": "Highlighted amber/rose protective barrier on any financial transaction > ₹0 ensuring no AI agent spends without founder authorization"
+  },
+  "motion": {
+    "transitions": "transition-colors duration-150 ease-out, transition-transform duration-200 ease-out",
+    "enter_animation": "framer-motion opacity and slight y-translation (y: 6 to y: 0) with staggered child delays (0.05s)",
+    "hover_lift": "hover:-translate-y-0.5 hover:shadow-md",
+    "reduced_motion": "respects prefers-reduced-motion via CSS media query override"
+  },
+  "accessibility": {
+    "wcag_level": "WCAG AA compliant (4.5:1 text-to-background contrast verified across all light mode tokens)",
+    "data_testids": "Strict data-testid naming convention on every button, input, tab, card, modal, and approval action",
+    "keyboard_nav": "Full tab index support on interactive items, visible focus rings (ring-2 ring-indigo-600 ring-offset-2)",
+    "screen_readers": "aria-live on streaming AI chat & status tickers, aria-expanded on accordions and drawers"
+  },
+  "image_urls": {
+    "founder_headshot": {
+      "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBwb3J0cmFpdCUyMGhlYWRzaG90fGVufDB8fHx8MTc5MzY0NDEwMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Founder Vickey Singh executive profile portrait",
+      "category": "executive_team"
+    },
+    "ceo_headshot": {
+      "url": "https://images.unsplash.com/photo-1685760259914-ee8d2c92d2e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBwb3J0cmFpdCUyMGhlYWRzaG90fGVufDB8fHx8MTc5MzY0NDEwMnww&ixlib=rb-4.1.0&q=85",
+      "description": "CEO Shipla Singh corporate leadership portrait",
+      "category": "executive_team"
+    },
+    "network_infrastructure": {
+      "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwYWklMjB0ZWNobm9sb2d5JTIwc2VydmVyJTIwbmV0d29ya3xlbnwwfHx8fDE3OTM2NDQxMDF8MA&ixlib=rb-4.1.0&q=85",
+      "description": "AI neural computing network and server cluster background for strategic console",
+      "category": "architecture_background"
+    }
+  },
+  "fourteen_ai_agents_manifest": [
+    {
+      "id": "agent-1",
+      "name": "AI CEO",
+      "designation": "Chief Executive & Strategy Orchestrator",
+      "department": "Executive Management",
+      "icon": "Crown",
+      "color": "#4338CA",
+      "responsibilities": ["Monitor overall company workflows", "Business planning & quarterly OKRs", "Assign and dispatch tasks to specialized agents", "Synthesize executive performance reports"],
+      "skills": ["Strategic Planning", "Agent Orchestration", "Risk Assessment", "Resource Allocation"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-2",
+      "name": "AI Software Developer",
+      "designation": "Lead Full-Stack Engineer",
+      "department": "Software Development",
+      "icon": "Code2",
+      "color": "#0284C7",
+      "responsibilities": ["Python, Java, TypeScript & React coding", "Web app & SaaS architecture", "Backend API microservices", "Bug fixing and refactoring"],
+      "skills": ["FastAPI", "React", "TypeScript", "Python", "API Design"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-3",
+      "name": "AI Research Agent",
+      "designation": "Chief Intelligence Analyst",
+      "department": "AI Research & Development",
+      "icon": "Compass",
+      "color": "#7C3AED",
+      "responsibilities": ["Deep technology benchmarking", "Market intelligence & competitor tracking", "AI algorithm evaluation", "Comprehensive technical papers"],
+      "skills": ["LLM Benchmarking", "Patent Search", "Market Landscaping", "Synthesized Reporting"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-4",
+      "name": "AI Data Scientist",
+      "designation": "Principal Predictive Modeler",
+      "department": "Data Science",
+      "icon": "LineChart",
+      "color": "#059669",
+      "responsibilities": ["Statistical data modeling", "Visual analytics & predictive forecasting", "Business metric correlation", "ML model fine-tuning"],
+      "skills": ["Pandas", "Scikit-Learn", "Forecasting", "Data Visualization"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-5",
+      "name": "AI Data Engineer",
+      "designation": "Data Infrastructure Architect",
+      "department": "Data Engineering",
+      "icon": "Database",
+      "color": "#D97706",
+      "responsibilities": ["MongoDB and SQL pipeline architecture", "ETL automated workflows", "Data sanitization & schema validation", "High-throughput data streaming"],
+      "skills": ["MongoDB Motor", "Data Pipelines", "Schema Migrations", "Data Quality"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-6",
+      "name": "AI DevOps Agent",
+      "designation": "Site Reliability & Cloud Lead",
+      "department": "DevOps & Cloud Computing",
+      "icon": "CloudCog",
+      "color": "#475569",
+      "responsibilities": ["Server health & uptime monitoring", "CI/CD automated deployment", "Supervisor & container orchestration", "Cloud cost optimization"],
+      "skills": ["CI/CD", "Docker", "Uvicorn/Vite", "Server Metrics", "Auto-scaling"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-7",
+      "name": "AI Cybersecurity Agent",
+      "designation": "Security & Compliance Officer",
+      "department": "Cybersecurity",
+      "icon": "ShieldCheck",
+      "color": "#DC2626",
+      "responsibilities": ["Vulnerability assessments & penetration audits", "Access log monitoring & anomaly detection", "API key & token security checks", "Data privacy compliance"],
+      "skills": ["Penetration Audits", "OWASP Verification", "Token Integrity", "Threat Analysis"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-8",
+      "name": "AI Testing Agent",
+      "designation": "Quality Assurance Specialist",
+      "department": "Quality Assurance & Testing",
+      "icon": "CheckCircle2",
+      "color": "#0D9488",
+      "responsibilities": ["Automated end-to-end test execution", "Regression and edge case detection", "Test coverage reporting", "Human verification checklist validation"],
+      "skills": ["Pytest", "Playwright", "Test Assertions", "Bug Reproduction"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-9",
+      "name": "AI HR Agent",
+      "designation": "People Operations Lead",
+      "department": "Human Resources",
+      "icon": "UserCheck",
+      "color": "#DB2777",
+      "responsibilities": ["Agent capability onboarding", "Task load balancing & skill matching", "Role job descriptions & specs", "Internal policy documentation"],
+      "skills": ["Workforce Planning", "Job Spec Generation", "Capacity Allocation", "Policy Governance"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-10",
+      "name": "AI Finance Agent",
+      "designation": "Treasurer & Budget Auditor",
+      "department": "Finance & Accounting",
+      "icon": "Coins",
+      "color": "#B45309",
+      "responsibilities": ["Expense logging & ledger maintenance", "Budget allocation reports (₹0-₹1,500 startup capital)", "Invoice generation & billing cycles", "Transaction proposal preparation for Founder approval"],
+      "skills": ["INR Ledger", "P&L Statements", "Invoice Automation", "Spend Gatekeeping"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-11",
+      "name": "AI Marketing Agent",
+      "designation": "Growth & Brand Strategist",
+      "department": "Marketing",
+      "icon": "Megaphone",
+      "color": "#EA580C",
+      "responsibilities": ["Social media campaign copies (LinkedIn, X)", "SEO content & technical blog posts", "Brand positioning & product marketing", "Audience sentiment analysis"],
+      "skills": ["Content Strategy", "Social Copywriting", "SEO Optimization", "Campaign Analytics"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-12",
+      "name": "AI Sales Agent",
+      "designation": "B2B Outbound & Lead Manager",
+      "department": "Sales & Business Development",
+      "icon": "TrendingUp",
+      "color": "#16A34A",
+      "responsibilities": ["B2B lead prospecting across startups & MSMEs", "Cold email pitch generation", "Customer discovery qualification", "Sales pipeline forecasting"],
+      "skills": ["Lead Scoring", "Pitch Writing", "Pipeline Velocity", "Client Discovery"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-13",
+      "name": "AI Customer Support Agent",
+      "designation": "Customer Success & Helpdesk",
+      "department": "Customer Support",
+      "icon": "Headphones",
+      "color": "#0891B2",
+      "responsibilities": ["24/7 ticket triage and resolution", "Hinglish + English user query handling", "FAQ & Knowledge Base curation", "Customer satisfaction (CSAT) analytics"],
+      "skills": ["Multi-turn FAQ", "Hinglish Resolution", "Ticket Triage", "CSAT Tracking"],
+      "default_status": "Active"
+    },
+    {
+      "id": "agent-14",
+      "name": "AI Product Innovation Agent",
+      "designation": "R&D & Product Architect",
+      "department": "Product Innovation & Design",
+      "icon": "Sparkle",
+      "color": "#9333EA",
+      "responsibilities": ["New product ideation (AI Agent Platform, CRM)", "Feature roadmap prioritization", "UI/UX prototype wireframe briefs", "Customer feedback synthesis"],
+      "skills": ["Roadmap Strategy", "PRD Generation", "Feature Matrix", "Innovation Prototyping"],
+      "default_status": "Active"
+    }
+  ],
+  "fifteen_departments_manifest": [
+    {"name": "Executive Management", "lead": "AI CEO", "agents_count": 1, "budget_allocated_inr": 250},
+    {"name": "Software Development", "lead": "AI Software Developer", "agents_count": 1, "budget_allocated_inr": 350},
+    {"name": "AI Research & Development", "lead": "AI Research Agent", "agents_count": 1, "budget_allocated_inr": 150},
+    {"name": "Data Science", "lead": "AI Data Scientist", "agents_count": 1, "budget_allocated_inr": 100},
+    {"name": "Data Engineering", "lead": "AI Data Engineer", "agents_count": 1, "budget_allocated_inr": 100},
+    {"name": "DevOps & Cloud Computing", "lead": "AI DevOps Agent", "agents_count": 1, "budget_allocated_inr": 150},
+    {"name": "Cybersecurity", "lead": "AI Cybersecurity Agent", "agents_count": 1, "budget_allocated_inr": 100},
+    {"name": "Quality Assurance & Testing", "lead": "AI Testing Agent", "agents_count": 1, "budget_allocated_inr": 50},
+    {"name": "Human Resources", "lead": "AI HR Agent", "agents_count": 1, "budget_allocated_inr": 50},
+    {"name": "Finance & Accounting", "lead": "AI Finance Agent", "agents_count": 1, "budget_allocated_inr": 50},
+    {"name": "Marketing", "lead": "AI Marketing Agent", "agents_count": 1, "budget_allocated_inr": 50},
+    {"name": "Sales & Business Development", "lead": "AI Sales Agent", "agents_count": 1, "budget_allocated_inr": 50},
+    {"name": "Customer Support", "lead": "AI Customer Support Agent", "agents_count": 1, "budget_allocated_inr": 0},
+    {"name": "Project Management & Operations", "lead": "AI CEO & Orchestrator", "agents_count": 1, "budget_allocated_inr": 0},
+    {"name": "Product Innovation & Design", "lead": "AI Product Innovation Agent", "agents_count": 1, "budget_allocated_inr": 0}
+  ],
+  "products_and_services_catalog": {
+    "software_products": [
+      {"name": "ZENVORA AI Agent Platform", "type": "Core SaaS", "status": "Active Development"},
+      {"name": "Business Management Software", "type": "Enterprise Suite", "status": "Ready"},
+      {"name": "Customer Support AI", "type": "Multi-channel Bot", "status": "Live"},
+      {"name": "AI Coding Assistant", "type": "Developer Tool", "status": "Beta"},
+      {"name": "Data Analytics Platform", "type": "BI Dashboard", "status": "Ready"},
+      {"name": "HR Management Software", "type": "Internal & B2B", "status": "Ready"},
+      {"name": "Finance Automation", "type": "Accounting Engine", "status": "Ready"},
+      {"name": "Marketing Automation", "type": "Content Suite", "status": "Active"},
+      {"name": "AI Research Platform", "type": "Intelligence Hub", "status": "Active"},
+      {"name": "Workflow Automation", "type": "Agentic Orchestrator", "status": "Live"}
+    ],
+    "services_pricing_tiers": [
+      {"tier": "Basic Plan", "price_inr": 499, "interval": "monthly", "description": "1 Dedicated AI Agent + Standard Support + 500 Tasks/mo"},
+      {"tier": "Professional Plan", "price_inr": 1499, "interval": "monthly", "description": "5 Multi-Agent Workflows + Priority Inference + 2,500 Tasks/mo"},
+      {"tier": "Business Plan", "price_inr": 4999, "interval": "monthly", "description": "Full 14 AI Agent Fleet + Custom Integrations + Unlimited Tasks"},
+      {"tier": "Enterprise Custom", "price_inr": 15000, "interval": "custom", "description": "Bespoke Multi-Agent Company Setup + Dedicated Human Support"}
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Read this blueprint carefully. All 12 requested modules must be fully reachable via the Navigation sidebar and sub-routes in frontend/src/App.tsx.",
+    "2. Implement the Light-mode executive UI: page background #F8FAFC, crisp white panels #FFFFFF with 1px border #E2E8F0, dark sidebar #0F172A with bright blue/indigo accents.",
+    "3. Seed rich data for all 14 AI Agents and 15 Departments in backend/seed.py so the dashboard is immediately vibrant, populated, and functional.",
+    "4. Add an AI CEO Orchestration flow where the user can submit a company objective (e.g. 'Launch AI Chatbot SaaS for Real Estate Startups') and the AI CEO generates a structured multi-agent task breakdown.",
+    "5. Use Emergent LLM key integration for AI CEO planning and the AI Assistant chat (pure English + Hinglish support).",
+    "6. Include a simple Founder PIN auth (default '1234') with persistent session in localStorage/cookies, allowing the founder to securely access all 12 modules.",
+    "7. Implement the Human Approval System with special prominence in the Finance and Task modules (e.g. pending budget spend > ₹0 requires Founder approval button).",
+    "8. Add responsive Recharts charts in Performance and Finance modules with tooltips, legend, and INR formatting.",
+    "9. Use lucide-react icons and ensure all interactive elements have data-testid attributes."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Follow WCAG AA contrast rules with dark slate text (#0F172A) on light backgrounds (#F8FAFC, #FFFFFF).",
+    "Never use dark gradients as primary backgrounds. Maintain a pristine light-mode executive aesthetic.",
+    "Always provide immediate feedback with Sonner toast notifications on actions like task creation, approval, settings update, or chat responses.",
+    "Include subtle motion/react staggered animations for list and grid items.",
+    "Ensure numbers and currencies consistently format with Indian Rupees (₹) and Indian number system (e.g. ₹1,499, ₹50,000)."
+  ]
+}
